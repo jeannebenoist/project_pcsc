@@ -20,7 +20,8 @@ endif()
 
 # Library: all the code except main
 add_library(rootfinding
-        src/Function.cpp)
+        src/Function.cpp
+        src/IterativeRootFinder.cpp)
 target_include_directories(rootfinding PUBLIC include)
 target_link_libraries(rootfinding PUBLIC Eigen3::Eigen)
 if(NOT MSVC)
