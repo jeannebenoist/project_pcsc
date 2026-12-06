@@ -23,6 +23,9 @@ add_library(rootfinding
         src/Function.cpp
         src/IterativeRootFinder.cpp
         src/Bisection.cpp
+        src/Newton.cpp
+        src/ModifiedNewton.cpp
+        src/Chord.cpp
         src/FunctionLibrary.cpp)
 target_include_directories(rootfinding PUBLIC include)
 target_link_libraries(rootfinding PUBLIC Eigen3::Eigen)
