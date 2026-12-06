@@ -26,7 +26,11 @@ add_library(rootfinding
         src/Newton.cpp
         src/ModifiedNewton.cpp
         src/Chord.cpp
-        src/FunctionLibrary.cpp)
+        src/FixedPoint.cpp
+        src/AitkenFixedPoint.cpp
+        src/Config.cpp
+        src/FunctionLibrary.cpp
+        src/SolverFactory.cpp)
 target_include_directories(rootfinding PUBLIC include)
 target_link_libraries(rootfinding PUBLIC Eigen3::Eigen)
 if(NOT MSVC)
