@@ -30,12 +30,17 @@ add_library(rootfinding
         src/AitkenFixedPoint.cpp
         src/Config.cpp
         src/FunctionLibrary.cpp
-        src/SolverFactory.cpp)
+        src/SolverFactory.cpp
+        src/ResultWriter.cpp)
 target_include_directories(rootfinding PUBLIC include)
 target_link_libraries(rootfinding PUBLIC Eigen3::Eigen)
 if(NOT MSVC)
     target_compile_options(rootfinding PRIVATE -Wall -Wextra -Wpedantic)
 endif()
+
+# Main executable
+add_executable(solver src/main.cpp)
+target_link_libraries(solver PRIVATE rootfinding)
 
 # Tests
 enable_testing()
