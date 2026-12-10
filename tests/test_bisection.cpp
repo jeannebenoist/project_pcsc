@@ -1,6 +1,6 @@
 /**
 * @file test_bisection.cpp
- * @brief Tests of the bisection method.
+ * @brief tests of the bisection method.
  */
 #include <cmath>
 

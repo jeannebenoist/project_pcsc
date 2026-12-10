@@ -1,6 +1,6 @@
 /**
 * @file test_fixed_point.cpp
- * @brief Tests of the fixed-point method.
+ * @brief tests of the fixed-point method.
  */
 #include <cmath>
 #include "AitkenFixedPoint.hpp"

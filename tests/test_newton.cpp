@@ -1,6 +1,6 @@
 /**
  * @file test_newton.cpp
- * @brief Tests of Newton, modified Newton and the chord method.
+ * @brief tests of Newton, modified Newton and the chord method.
  */
 #include <cmath>
 

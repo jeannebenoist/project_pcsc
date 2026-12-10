@@ -42,6 +42,6 @@ endif()
 add_executable(solver src/main.cpp)
 target_link_libraries(solver PRIVATE rootfinding)
 
-# Tests
+# tests
 enable_testing()
 add_subdirectory(tests)

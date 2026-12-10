@@ -1,6 +1,6 @@
 /**
  * @file test_config.cpp
- * @brief Tests of the input reader and of the factory.
+ * @brief tests of the input reader and of the factory.
  */
 #include <sstream>
 #include <string>
