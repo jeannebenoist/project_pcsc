@@ -1,6 +1,8 @@
 # Project 3: non-linear systems
 
-Solve **f(x) = 0** for f : R^n -> R^m.
+Solve **f(x) = 0** for f : R^n -> R^m with six root-finding methods:
+bisection, Newton, modified Newton, chord, fixed point and Aitken-accelerated
+fixed point.
 
 ## Compilation
 
@@ -90,7 +92,7 @@ Result, Config, SolverFactory, ResultWriter, makeFunction
 - The criterion `||f(x)|| < tol` depends on the scale of f; for a multiple
   root, the error on x can be much larger than `tol`.
 
-## Future work
+## Perspectives
 
 Formulas read from the input with symbolic differentiation (SymEngine),
 functions given by a table of values, secant and Halley methods, deflation
