@@ -100,7 +100,7 @@ to find several roots.
 
 ## Use of an LLM
 
-We used LLM to correct and detect some bugs, to add some comments also. 
+We used LLM to correct and detect some bugs, to add some comments also (doxygen). 
 We used it also at the beginning of the project to help us build a visual diagram
 of the architecture of the project.
 
