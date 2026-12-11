@@ -1,6 +1,6 @@
 /**
  * @file ResultWriter.cpp
- * Implementation of the output
+ * @brief start docs/html/index.htmlImplementation of the output
  */
 #include "ResultWriter.hpp"
 

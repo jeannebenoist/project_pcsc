@@ -10,7 +10,7 @@
 #include "Result.hpp"
 
 /**
- * Writes a result to a stream (screen, file, test string)
+ * @brief Writes a result to a stream (screen, file, test string)
  */
 class ResultWriter {
 public:

@@ -10,7 +10,7 @@
 #include "Result.hpp"
 
 /**
- * "Give me f, I return a root."
+ * @brief "Give me f, I return a root."
  *
  * not all solvers are iterative. This class therefore mentions neither tolerance nor iterations.
  */

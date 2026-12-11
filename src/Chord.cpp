@@ -1,6 +1,6 @@
 /**
  * @file Chord.cpp
- *  Impleentation of the chord method
+ * @brief Impleentation of the chord method
  */
 #include "Chord.hpp"
 

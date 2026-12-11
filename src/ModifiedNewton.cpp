@@ -1,6 +1,6 @@
 /**
  * @file ModifiedNewton.cpp
- * Implementation of modified Newton.
+ * @brief Implementation of modified Newton.
  */
 #include "ModifiedNewton.hpp"
 

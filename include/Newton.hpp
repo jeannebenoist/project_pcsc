@@ -1,6 +1,6 @@
 /**
  * @file Newton.hpp
- * Newton's method, and base of the methods that look like it.
+ * @brief Newton's method, and base of the methods that look like it.
  */
 #pragma once
 
@@ -9,7 +9,7 @@
 #include "IterativeRootFinder.hpp"
 
 /**
- *  x_{k+1} = x_k + delta, where A delta = -f(x_k).
+ * @brief x_{k+1} = x_k + delta, where A delta = -f(x_k).
  *
  * Newton, modified Newton and the chord method do exactly the same step. The
  * only difference is the matrix A:

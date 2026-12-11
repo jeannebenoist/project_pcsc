@@ -1,6 +1,6 @@
 /**
  * @file ModifiedNewton.hpp
- * Modified Newton: the derivative is frozen after the first iteration
+ * @brief Modified Newton: the derivative is frozen after the first iteration
  */
 #pragma once
 
@@ -10,7 +10,7 @@
 #include "Newton.hpp"
 
 /**
- * Like Newton, but A = f'(x_0) for all iterations.
+ * @brief Like Newton, but A = f'(x_0) for all iterations.
  *
  * Each iteration is cheaper, but convergence becomes linear.
  */

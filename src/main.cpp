@@ -1,6 +1,6 @@
 /**
  * @file main.cpp
- * Main executable
+ * @brief Main executable
  *
  * Usage: ./solver <input_file>
  * Exit code: 0 converged, 1 input error, 2 did not converge.

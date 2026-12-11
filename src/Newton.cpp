@@ -1,6 +1,6 @@
 /**
  * @file Newton.cpp
- * Implementation of Newton's method.
+ * @brief Implementation of Newton's method.
  */
 #include "Newton.hpp"
 

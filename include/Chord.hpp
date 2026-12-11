@@ -1,6 +1,6 @@
 /**
  * @file Chord.hpp
- *  Chord method
+ * @brief Chord method
  */
 #pragma once
 
@@ -9,7 +9,7 @@
 #include "Newton.hpp"
 
 /**
- * x_{k+1} = x_k - f(x_k) / q with q = (f(b) - f(a)) / (b - a).
+ * @brief x_{k+1} = x_k - f(x_k) / q with q = (f(b) - f(a)) / (b - a).
  *
  * q is a finite difference over the whole interval [a,b], computed only
  * once so no derivative needed.
